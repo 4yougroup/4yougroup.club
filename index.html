@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="4YOU GROUP BV - Professionele schilderwerken, renovatie en binnenafwerking in Antwerpen en België.">
+  <meta name="theme-color" content="#17324d">
+  <title>4YOU GROUP BV | Schilderwerken & Renovatie</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header" id="top">
+    <div class="header-inner">
+      <a class="brand" href="#home" aria-label="4YOU GROUP home">
+        <svg class="brand-mark" viewBox="0 0 92 82" role="img" aria-label="4YOU GROUP logo">
+          <path d="M10 51 45 14l37 37H68L45 29 22 51Z" fill="#17324d"/>
+          <path d="M31 43h8v8h-8zm12 0h8v8h-8zm-12 12h8v8h-8zm12 0h8v8h-8z" fill="#17324d"/>
+          <path d="M61 33c8-3 13-9 15-18 1-5 5-7 9-5 5 2 5 8 2 13-3 6-9 10-16 12l-2 10-10-7Z" fill="#17324d"/>
+          <circle cx="82" cy="18" r="3.5" fill="#fff"/>
+          <path d="M54 39c12 8 24 4 32-4l-3 16-25 17-13-10Z" fill="#fff" stroke="#17324d" stroke-width="4"/>
+          <path d="M53 41c12 11 22 12 33 7-10 7-16 16-30 14-14-2-28-13-43-30 13 6 26 12 40 9Z" fill="#63a520"/>
+          <path d="M48 48c14 9 27 7 38 1-12 11-20 17-38 14-17-3-29-12-42-22 14 8 29 13 42 7Z" fill="#13a2c7"/>
+          <path d="M47 55c14 7 27 5 39-3-12 15-28 23-44 20-14-3-28-10-40-18 15 8 31 10 45 1Z" fill="#17324d"/>
+        </svg>
+        <span class="brand-copy"><strong>4YOU <em>GROUP</em></strong><small>RENOVATION &amp; PAINTING</small></span>
+      </a>
+
+      <nav class="nav" id="main-nav" aria-label="Hoofdnavigatie">
+        <a class="nav-link active" href="#home" data-i18n="navHome">Home</a>
+        <a class="nav-link" href="#services" data-i18n="navServices">Diensten</a>
+        <a class="nav-link" href="#projects" data-i18n="navProjects">Projecten</a>
+        <a class="nav-link" href="#about" data-i18n="navAbout">Over ons</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="lang-button" id="lang-button" type="button" aria-label="Choose language">NL <span>⌄</span></button>
+        <div class="lang-menu" id="lang-menu">
+          <button type="button" data-lang="nl">NL — Nederlands</button>
+          <button type="button" data-lang="fr">FR — Français</button>
+          <button type="button" data-lang="en">EN — English</button>
+        </div>
+        <a class="header-contact" href="#contact" data-i18n="navContact">Contact</a>
+        <button class="menu-button" id="menu-button" type="button" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow" data-i18n="heroEyebrow">Uw project, onze passie</p>
+        <h1 data-i18n="heroTitle">Schilderwerken &amp;<br><span>renovatie</span> met vakmanschap</h1>
+        <p class="hero-text" data-i18n="heroText">Van interieur en buitengevel tot volledige renovaties — wij leveren duurzame afwerking en resultaat waar u trots op kunt zijn.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#contact"><span data-i18n="heroQuote">Vraag een offerte</span><b>↗</b></a>
+          <a class="button button-outline" href="#projects" data-i18n="heroProjects">Bekijk projecten</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="paint-panel">
+          <div class="paint-swipe swipe-one"></div>
+          <div class="paint-swipe swipe-two"></div>
+          <div class="paint-swipe swipe-three"></div>
+        </div>
+        <div class="hero-badge"><strong>100%</strong><span data-i18n="badge">Kwaliteit</span></div>
+      </div>
+      <div class="hero-scroll"><span></span><small>SCROLL</small></div>
+    </section>
+
+    <section class="trust-strip" aria-label="Bedrijfsgegevens">
+      <div><strong>BE 1035.424.619</strong><span data-i18n="vat">Belgisch btw-nummer</span></div>
+      <div><strong data-i18n="areaTitle">Antwerpen &amp; België</strong><span data-i18n="areaText">Werktgebied</span></div>
+      <div><strong data-i18n="serviceTitle">Binnen &amp; buiten</strong><span data-i18n="serviceText">Complete afwerking</span></div>
+      <div><strong data-i18n="promiseTitle">Professioneel</strong><span data-i18n="promiseText">Nauwkeurig &amp; betrouwbaar</span></div>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="section-heading">
+        <div><p class="section-kicker" data-i18n="servicesKicker">Onze expertise</p><h2 data-i18n="servicesTitle">Alles voor een<br><span>perfect eindresultaat</span></h2></div>
+        <p data-i18n="servicesIntro">Wij combineren vakmanschap, mooie materialen en duidelijke communicatie voor een zorgeloze uitvoering van A tot Z.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card">
+          <div class="service-number">01</div><div class="service-icon">▥</div>
+          <h3 data-i18n="service1Title">Schilderwerken</h3>
+          <p data-i18n="service1Text">Interieur en exterieur, muren, plafonds, deuren en houten afwerking met een vlekkeloze eindlaag.</p>
+          <a href="#contact" aria-label="Meer over schilderwerken">↗</a>
+        </article>
+        <article class="service-card featured">
+          <div class="service-number">02</div><div class="service-icon">⌂</div>
+          <h3 data-i18n="service2Title">Renovatie</h3>
+          <p data-i18n="service2Text">Complete renovaties en herstelling van woonruimtes, met oog voor details en duurzame oplossingen.</p>
+          <a href="#contact" aria-label="Meer over renovatie">↗</a>
+        </article>
+        <article class="service-card">
+          <div class="service-number">03</div><div class="service-icon">≡</div>
+          <h3 data-i18n="service3Title">Binnenafwerking</h3>
+          <p data-i18n="service3Text">Stucwerk, vloeren, wandbekleding en alle afwerking die uw interieur een perfecte uitstraling geeft.</p>
+          <a href="#contact" aria-label="Meer over binnenafwerking">↗</a>
+        </article>
+        <article class="service-card">
+          <div class="service-number">04</div><div class="service-icon">◇</div>
+          <h3 data-i18n="service4Title">Postbouw reiniging</h3>
+          <p data-i18n="service4Text">Grondige opruiming en reiniging na bouw- of renovatiewerken, klaar voor de eerste bewoner.</p>
+          <a href="#contact" aria-label="Meer over postbouw reiniging">↗</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="projects" id="projects">
+      <div class="projects-inner">
+        <div class="section-heading light">
+          <div><p class="section-kicker" data-i18n="projectsKicker">Recent werk</p><h2 data-i18n="projectsTitle">Projecten met<br><span>karakter</span></h2></div>
+          <a class="text-link" href="#contact"><span data-i18n="projectsLink">Uw project bespreken</span> ↗</a>
+        </div>
+        <div class="project-grid">
+          <article class="project-card project-one">
+            <div class="project-image"><div class="room room-living"><i></i><b></b><span></span></div></div>
+            <div class="project-meta"><div><small data-i18n="project1Type">Binnenafwerking</small><h3 data-i18n="project1Title">Modern appartement</h3></div><span>01</span></div>
+          </article>
+          <article class="project-card project-two">
+            <div class="project-image"><div class="room room-kitchen"><i></i><b></b><span></span></div></div>
+            <div class="project-meta"><div><small data-i18n="project2Type">Renovatie</small><h3 data-i18n="project2Title">Volledige woningrenovatie</h3></div><span>02</span></div>
+          </article>
+          <article class="project-card project-three">
+            <div class="project-image"><div class="room room-arch"><i></i><b></b><span></span></div></div>
+            <div class="project-meta"><div><small data-i18n="project3Type">Schilderwerken</small><h3 data-i18n="project3Title">Buitengevel &amp; detailwerk</h3></div><span>03</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-visual">
+        <div class="about-frame"><div class="brush-art"><span></span><i></i><b></b></div></div>
+        <div class="experience"><strong>4YOU</strong><span data-i18n="experience">Vakmanschap<br>voor elk project</span></div>
+      </div>
+      <div class="about-copy">
+        <p class="section-kicker" data-i18n="aboutKicker">Over 4YOU GROUP</p>
+        <h2 data-i18n="aboutTitle">Uw idee. Ons vak.<br><span>Een sterk resultaat.</span></h2>
+        <p data-i18n="aboutText">Bij 4YOU GROUP gaan we zorgvuldig om met elk detail. Wij luisteren naar uw wensen, adviseren transparant en zorgen voor een nette, tijdige oplevering.</p>
+        <ul>
+          <li data-i18n="about1">Heldere offerte en planning</li>
+          <li data-i18n="about2">Netjes gewerkt, ook na oplevering</li>
+          <li data-i18n="about3">Persoonlijk aanspreekpunt</li>
+        </ul>
+        <a class="button button-primary" href="#contact"><span data-i18n="aboutButton">Maak kennis met ons</span><b>↗</b></a>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="contact-copy">
+        <p class="section-kicker" data-i18n="contactKicker">Start uw project</p>
+        <h2 data-i18n="contactTitle">Vertel ons wat u<br><span>voor ogen heeft.</span></h2>
+        <p data-i18n="contactText">Ontvang een vrijblijvende prijsopgave of bespreek eerst de mogelijkheden met ons team.</p>
+        <div class="contact-details">
+          <a href="tel:+32400000000"><small data-i18n="phoneLabel">Telefoon</small><strong>+32 (0) 400 00 00 00</strong></a>
+          <a href="mailto:info@4yougroup.club"><small>Email</small><strong>info@4yougroup.club</strong></a>
+        </div>
+      </div>
+      <form class="contact-form" id="contact-form">
+        <label><span data-i18n="formName">Naam</span><input type="text" name="name" required placeholder="Uw naam"></label>
+        <label><span data-i18n="formEmail">E-mail</span><input type="email" name="email" required placeholder="naam@email.be"></label>
+        <label><span data-i18n="formPhone">Telefoon</span><input type="tel" name="phone" placeholder="Uw telefoonnummer"></label>
+        <label><span data-i18n="formMessage">Vertel ons over uw project</span><textarea name="message" rows="4" required placeholder="Wat mogen we voor u realiseren?"></textarea></label>
+        <button class="button button-primary" type="submit"><span data-i18n="formSubmit">Verstuur aanvraag</span><b>↗</b></button>
+        <p class="form-status" id="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#home">
+      <svg class="brand-mark" viewBox="0 0 92 82" aria-hidden="true"><path d="M10 51 45 14l37 37H68L45 29 22 51Z" fill="#fff"/><path d="M31 43h8v8h-8zm12 0h8v8h-8zm-12 12h8v8h-8zm12 0h8v8h-8z" fill="#fff"/><path d="M61 33c8-3 13-9 15-18 1-5 5-7 9-5 5 2 5 8 2 13-3 6-9 10-16 12l-2 10-10-7Z" fill="#fff"/><circle cx="82" cy="18" r="3.5" fill="#17324d"/><path d="M53 41c12 11 22 12 33 7-10 7-16 16-30 14-14-2-28-13-43-30 13 6 26 12 40 9Z" fill="#76b84a"/><path d="M47 55c14 7 27 5 39-3-12 15-28 23-44 20-14-3-28-10-40-18 15 8 31 10 45 1Z" fill="#b2a15a"/></svg>
+      <span class="brand-copy"><strong>4YOU <em>GROUP</em></strong><small>RENOVATION &amp; PAINTING</small></span>
+    </a>
+    <p>© 2026 4YOU GROUP BV · BE 1035.424.619</p>
+    <a href="#top" class="back-top">TOP ↑</a>
+  </footer>
+</body>
+</html>
